@@ -13,3 +13,6 @@ Desktop.ini
 # EFI build artifacts
 *.log
 *.dSYM
+
+# Temporary scripts
+create_repo.bat
