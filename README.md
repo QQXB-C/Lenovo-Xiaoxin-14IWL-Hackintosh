@@ -109,19 +109,11 @@
 
 ## 安装指引
 
-1. 使用 ProperTree/OCAT 生成并替换 SMBIOS (MacBookPro15,4) 的 Serial/MLB/ROM
-2. 在 BIOS 中关闭 Secure Boot 和 Intel PTT
-3. 将 EFI 复制到 ESP 分区
-4. 使用 macOS 安装器进行安装
+1. 在 BIOS 中关闭 Secure Boot 和 Intel PTT
+2. 将 EFI 复制到 ESP 分区
+3. 使用 macOS 安装器进行安装
 
-## 电池修复说明
 
-当前电池无法正常显示电量, 可尝试以下方向:
-
-1. **SSDT-EC 定制** - 确认电池 EC 路径是否正确 (PNP0C09)
-2. **SMCBatteryManager + ECEnabler** - 检查 EC 字段是否被 I/O 操作拦截
-3. **YogaSMC** - 部分联想机型使用 YogaSMC 替代 SMCBatteryManager 可正常工作
-4. 重命名 BAT1/BAT2 等 ACPI 电池设备以匹配 macOS 规范
 
 ## 致谢
 
