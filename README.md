@@ -1,5 +1,5 @@
 # Lenovo XiaoXin 14 2019 IWL (81QM) - Hackintosh OpenCore EFI
-
+**本内容使用Deepseek生成**
 ## 配置概览
 
 | 项目 | 规格 |
@@ -20,7 +20,6 @@
 
 ### 正常工作
 
-- [x] CPU 变频/电源管理
 - [x] Intel UHD Graphics 620 (显存 2048MB, 正确 framebuffer 注入)
 - [x] 声卡 (AppleALC, layout-id=11)
 - [x] Intel 无线网卡 (AirportItlwm, Sonoma 14.4)
@@ -28,11 +27,9 @@
 - [x] USB 端口
 - [x] 键盘 (VoodooPS2)
 - [x] 触控板 (VoodooI2C)
-- [x] 屏幕背光调节 (BrightnessKeys + SSDT-PNLF)
-- [x] 亮度快捷键
+- [x] 屏幕背光调节
+- [x] 亮度快捷键（需要配合MonitorControl）
 - [x] 睡眠/唤醒
-- [x] 合盖/开盖检测
-- [x] NVRAM (原生支持, SSDT-PMC)
 - [x] SATA / NVMe 硬盘
 - [x] 有线网卡 USB (ASIX/Realtek USB FE)
 
@@ -44,6 +41,7 @@
 
 - NVIDIA MX230 独显已通过 SSDT-GPU-DISABLE-OFF 禁用 (黑苹果不支持)
 - Intel 无线网卡在 macOS 下需要 AirportItlwm 特定版本, 建议对应系统版本选择正确的 kext
+- 其他问题暂时未测试，系统大部分功能可正常使用，AppleID可登录
 
 ## 软件版本
 
